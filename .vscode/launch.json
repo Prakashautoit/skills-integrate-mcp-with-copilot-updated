@@ -5,15 +5,11 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Launch Mergington WebApp",
-      "type": "debugpy",
+      "name": "Memory Match Arena",
+      "type": "chrome",
       "request": "launch",
-      "module": "uvicorn",
-      "args": [
-        "src.app:app",
-        "--reload"
-      ],
-      "jinja": true
+      "url": "http://localhost:8080",
+      "webRoot": "${workspaceFolder}/Gaming/src"
     }
   ]
 }

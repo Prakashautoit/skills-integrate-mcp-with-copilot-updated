@@ -1,16 +1,55 @@
-# Integrate MCP with Copilot
+# 🌍 Memory Match Arena
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+**A web-based Memory Match card game featuring countries and flags**
 
-Hey Prakashautoit!
+## Quick Start
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+```bash
+cd Gaming
+npm install
+npm start
+```
 
-Remember, it's self-paced so feel free to take a break! ☕️
+Game available at: **http://127.0.0.1:8080**
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/Prakashautoit/skills-integrate-mcp-with-copilot-updated/issues/1)
+## About
+
+Memory Match Arena is a fully-featured card-matching memory game built with vanilla JavaScript (ES6+), featuring:
+
+- 🎮 **3 Difficulty Levels**: 4×4 (8 pairs), 6×6 (18 pairs), 8×8 (32 pairs)
+- ⏱️ **Real-time Timer**: Track your performance
+- 🏆 **Scoring System**: Dynamic scoring with S-D rating system
+- 📊 **Leaderboard**: Persistent high score tracking
+- 🎨 **32 Countries**: Complete flag emoji dataset
+- 📱 **Mobile Responsive**: Works on all devices
+- ✨ **Smooth Animations**: Flip, match, and celebration effects
+
+## Architecture
+
+**Clean Code Principles** with no external dependencies:
+- Pure game logic separated from UI (lib → view → features)
+- Observer pattern for event-driven design
+- ES6 modules for code organization
+- localStorage for data persistence
+
+## Browse the Code
+
+```
+Gaming/src/
+├── lib/              # Core game logic
+├── view/             # UI controllers
+├── features/         # Reusable features
+├── data/             # Game assets
+└── [HTML/CSS/JS]     # Main files
+```
+
+## Workspace Structure
+
+- **Gaming/** - Memory Match Arena application
+- **.vscode/launch.json** - Debug configuration
 
 ---
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+**Status**: ✅ Production Ready  
+**Play Now**: http://127.0.0.1:8080
 
